@@ -58,5 +58,14 @@ Cloud Vision API enabled
 
 Service account key JSON downloaded and placed in project
 
-app.yaml includes:
+app.yaml includes.
 
+## 4. state of system
+
+## Application is fully working as of last deployment.
+
+Upload form visible and functional
+
+Google Vision API returns accurate labels
+
+Deployment to GAE successful
