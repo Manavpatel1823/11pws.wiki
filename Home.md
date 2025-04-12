@@ -17,5 +17,46 @@ This is the live version of our Node.js + Express web app hosted on Google App E
 
 ## ➤ After Upload
 
-![]()
+![](https://github.com/Manavpatel1823/11pws/blob/main/after_img.png)
+
+
+## 3. explanation
+
+## Tech Stack:
+
+Node.js + Express: Server framework
+
+Multer: To handle image uploads (via memory storage for GAE)
+
+Google Cloud Vision: For image label detection
+
+Google App Engine: Deployment platform
+
+## How it Works:
+
+User selects and uploads an image from the browser via index.html.
+
+The image is handled by multer.memoryStorage() to avoid writing to disk.
+
+Image buffer is passed to @google-cloud/vision's labelDetection method.
+
+Returned labels are rendered as an HTML list.
+
+## Key Files:
+
+server.js: Handles routes and logic
+
+.env: Contains the path to the service account JSON file (used locally)
+
+app.yaml: Configures GAE deployment, including runtime and env variables
+
+views/index.html: Frontend form to upload the image
+
+## Google Cloud Setup:
+
+Cloud Vision API enabled
+
+Service account key JSON downloaded and placed in project
+
+app.yaml includes:
 
